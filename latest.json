@@ -2,7 +2,7 @@
   "latestVersion": "1.0.1",
   "latestBuildNumber": 2,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/tag/v1.0.1",
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.1/beveltry-v1.0.1.apk",
   "sha256": "EE3D35C2B31E9E9BC1B005D5457D12A8F8B9F23A9F058B00763CEA90CE1DF78B",
   "changelog": "v1.0.1: corretta la creazione account (permesso internet), sincronizzazione strap solo dal momento di creazione account, corretto l'interruttore della sveglia nella home.",
   "publishedAtUtc": "2026-12-19T21:00:00Z"
