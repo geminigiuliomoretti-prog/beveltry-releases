@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.0.0",
-  "latestBuildNumber": 1,
+  "latestVersion": "1.0.1",
+  "latestBuildNumber": 2,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/tag/v1.0.0",
-  "sha256": "7C81D3FB82378D25BAF9010F644835CB9DEF16423A1092B864D062A3A40B9EC6",
-  "changelog": "Prima release Android Beveltry v1.0.0: nuova UI Swiss Design, Cloud Sync cifrato Supabase EU, aggiornamenti diretti APK, algoritmi WHOOP 5.0 ricalibrati (sonno, fabbisogno, sync storico flash, notifiche batteria/recovery, diario personalizzabile, sveglia ricorrente).",
-  "publishedAtUtc": "2026-12-19T19:50:43Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/tag/v1.0.1",
+  "sha256": "EE3D35C2B31E9E9BC1B005D5457D12A8F8B9F23A9F058B00763CEA90CE1DF78B",
+  "changelog": "v1.0.1: corretta la creazione account (permesso internet), sincronizzazione strap solo dal momento di creazione account, corretto l'interruttore della sveglia nella home.",
+  "publishedAtUtc": "2026-12-19T21:00:00Z"
 }
