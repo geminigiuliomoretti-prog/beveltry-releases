@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.0.2",
-  "latestBuildNumber": 3,
+  "latestVersion": "1.0.3",
+  "latestBuildNumber": 4,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.2/beveltry-v1.0.2.apk",
-  "sha256": "9A572AC28AB58E5A9BB7A8B71A6EAD2EC6AC3403E3360595E8E374E8B238DF9A",
-  "changelog": "v1.0.2: corretta sincronizzazione infinita su account nuovo, nessun calcolo Recovery Score senza dati di sonno, mantenuta la posizione di scroll nel Diario alla pressione di X/No.",
-  "publishedAtUtc": "2026-12-19T22:42:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.3/beveltry-v1.0.3.apk",
+  "sha256": "A69AB18FE1F1AFD99CEDF49E0619607B4DFCF754EBC1EB6C1DA678892760A91C",
+  "changelog": "v1.0.3: risolto blocco avvio sulla rotellina, corretta sincronizzazione infinita su account nuovo, nessun Recovery Score senza dati di sonno, mantenuta la posizione di scroll nel Diario.",
+  "publishedAtUtc": "2026-12-19T23:14:00Z"
 }
