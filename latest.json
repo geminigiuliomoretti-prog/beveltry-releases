@@ -2,7 +2,8 @@
   "latestVersion": "1.0.0",
   "latestBuildNumber": 1,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/latest",
-  "changelog": "Prima release Android Beveltry (WHOOP 5.0, Swiss Design UI, Cloud Sync cifrato e aggiornamenti diretti APK).",
-  "publishedAtUtc": "2026-12-19T19:20:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/tag/v1.0.0",
+  "sha256": "7C81D3FB82378D25BAF9010F644835CB9DEF16423A1092B864D062A3A40B9EC6",
+  "changelog": "Prima release Android Beveltry v1.0.0: nuova UI Swiss Design, Cloud Sync cifrato Supabase EU, aggiornamenti diretti APK, algoritmi WHOOP 5.0 ricalibrati (sonno, fabbisogno, sync storico flash, notifiche batteria/recovery, diario personalizzabile, sveglia ricorrente).",
+  "publishedAtUtc": "2026-12-19T19:50:43Z"
 }
