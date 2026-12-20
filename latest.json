@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.0.6",
-  "latestBuildNumber": 7,
+  "latestVersion": "1.0.7",
+  "latestBuildNumber": 8,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.6/beveltry-v1.0.6.apk",
-  "sha256": "FC46EB2ED2CB3B2B297930830B180117D0D921C2BC6E377B535DB556825655AE",
-  "changelog": "v1.0.6: 3 cerchi uguali in Home con solo 2 card Salute e Stress, card Sonno di stanotte stile reference, bottom bar floating con pulsante Advisor separato e tendina trascinabile, calendario Dynamic Island dall'alto, grafici Storico con media periodo/min/max/intervallo custom/categorie/descrizioni, sotto-punteggi ordinati e trend in Sonno e Recovery.",
-  "publishedAtUtc": "2026-12-20T14:30:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.7/beveltry-v1.0.7.apk",
+  "sha256": "2E3CF50F2710660C35F21141CB6F04171EAD7BB7876F5649B10DDF161DA0C258",
+  "changelog": "v1.0.7: nuova UI Dark grafite WHOOP + Light mode, colore Sonno #7BA1BB, 3 ring Home più compatti con Recovery rialzato ed estremità quasi nette, ring dettaglio senza card, Menu ripulito dal verde, bottom bar Liquid Glass con nuova icona Home, fix preservazione ora sveglia, Stress Live (Misura ora 60-90s), Coach multimodale con allegati/vision e 17 azioni reali con conferma 1 tap.",
+  "publishedAtUtc": "2026-12-20T20:10:00Z"
 }
