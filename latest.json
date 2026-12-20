@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.0.3",
-  "latestBuildNumber": 4,
+  "latestVersion": "1.0.4",
+  "latestBuildNumber": 5,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.3/beveltry-v1.0.3.apk",
-  "sha256": "A69AB18FE1F1AFD99CEDF49E0619607B4DFCF754EBC1EB6C1DA678892760A91C",
-  "changelog": "v1.0.3: risolto blocco avvio sulla rotellina, corretta sincronizzazione infinita su account nuovo, nessun Recovery Score senza dati di sonno, mantenuta la posizione di scroll nel Diario.",
-  "publishedAtUtc": "2026-12-19T23:14:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.4/beveltry-v1.0.4.apk",
+  "sha256": "96F6262944E5EAA91055D6263B8AF26F5F0F64D4BA30E6A58CD4680B87C01F3F",
+  "changelog": "v1.0.4: risolta sincronizzazione infinita e barra blu bloccata, notifica BLE silenziosa, nuova sezione La mia dashboard in Home, Recovery nel cerchio, Sforzo giornaliero e Baseline ripuliti, assi/legenda su grafici Salute, scheda Dispositivo pulita e Diagnostica BLE nascosta in Altro.",
+  "publishedAtUtc": "2026-12-20T12:51:00Z"
 }
