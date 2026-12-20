@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.0.5",
-  "latestBuildNumber": 6,
+  "latestVersion": "1.0.6",
+  "latestBuildNumber": 7,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.5/beveltry-v1.0.5.apk",
-  "sha256": "C5A012FBF126980870268FE870F92558E6F6E484166A7CF47414BEA564121D04",
-  "changelog": "v1.0.5: podio 3 cerchi sfalsati in Home (Sonno, Recovery, Sforzo), card Salute cliccabile, La mia dashboard 7gg/30gg con frecce direzionali intelligenti, Sonno con mezzaluna in Attività di oggi, nuova card Sveglia, calendario con pallini Recovery, Stress Monitor continuo e dettaglio Sonno con tutti i sotto-punteggi.",
-  "publishedAtUtc": "2026-12-20T13:35:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.6/beveltry-v1.0.6.apk",
+  "sha256": "FC46EB2ED2CB3B2B297930830B180117D0D921C2BC6E377B535DB556825655AE",
+  "changelog": "v1.0.6: 3 cerchi uguali in Home con solo 2 card Salute e Stress, card Sonno di stanotte stile reference, bottom bar floating con pulsante Advisor separato e tendina trascinabile, calendario Dynamic Island dall'alto, grafici Storico con media periodo/min/max/intervallo custom/categorie/descrizioni, sotto-punteggi ordinati e trend in Sonno e Recovery.",
+  "publishedAtUtc": "2026-12-20T14:30:00Z"
 }
