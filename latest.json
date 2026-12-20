@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.0.4",
-  "latestBuildNumber": 5,
+  "latestVersion": "1.0.5",
+  "latestBuildNumber": 6,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.4/beveltry-v1.0.4.apk",
-  "sha256": "96F6262944E5EAA91055D6263B8AF26F5F0F64D4BA30E6A58CD4680B87C01F3F",
-  "changelog": "v1.0.4: risolta sincronizzazione infinita e barra blu bloccata, notifica BLE silenziosa, nuova sezione La mia dashboard in Home, Recovery nel cerchio, Sforzo giornaliero e Baseline ripuliti, assi/legenda su grafici Salute, scheda Dispositivo pulita e Diagnostica BLE nascosta in Altro.",
-  "publishedAtUtc": "2026-12-20T12:51:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.5/beveltry-v1.0.5.apk",
+  "sha256": "C5A012FBF126980870268FE870F92558E6F6E484166A7CF47414BEA564121D04",
+  "changelog": "v1.0.5: podio 3 cerchi sfalsati in Home (Sonno, Recovery, Sforzo), card Salute cliccabile, La mia dashboard 7gg/30gg con frecce direzionali intelligenti, Sonno con mezzaluna in Attività di oggi, nuova card Sveglia, calendario con pallini Recovery, Stress Monitor continuo e dettaglio Sonno con tutti i sotto-punteggi.",
+  "publishedAtUtc": "2026-12-20T13:35:00Z"
 }
