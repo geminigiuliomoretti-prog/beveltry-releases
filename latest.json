@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.1.1",
-  "latestBuildNumber": 11,
+  "latestVersion": "1.1.4",
+  "latestBuildNumber": 14,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.1/beveltry-v1.1.1.apk",
-  "sha256": "F7646CF9E2030E9BAFC3ABB64507E99753CBB47265D0FB8A49519E4ED7F18D93",
-  "changelog": "v1.1.1: passi solo dal cinturino WHOOP con reset automatico di valori sballati (es. 48.000 passi / 48 km) e blocco anti-salto, 21 card sport/sonno illustrate compatte da 66 dp (nuove: Sonno, Padel, Sollevamento pesi, Trail Running, Trekking, Spinning, MTB, HIIT, Functional Fitness, Boxe), supporto chiavi Gemini AQ. (header x-goog-api-key + fallback Vertex AI Express Mode).",
-  "publishedAtUtc": "2026-12-21T13:44:06Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.4/beveltry-v1.1.4.apk",
+  "sha256": "408B24987CE6BF4176422A2C8C71AB3A11769D236925589230C116A4AB2658B2",
+  "changelog": "Nuovi sfondi Home per tutte le 26 attività e Sonno/Sveglia, icone minimaliste, menu Allenamento aggiornato, fix performance e tema chiaro.",
+  "publishedAtUtc": "2026-12-21T22:14:00Z"
 }
