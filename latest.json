@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.0.7",
-  "latestBuildNumber": 8,
+  "latestVersion": "1.0.9",
+  "latestBuildNumber": 10,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.7/beveltry-v1.0.7.apk",
-  "sha256": "2E3CF50F2710660C35F21141CB6F04171EAD7BB7876F5649B10DDF161DA0C258",
-  "changelog": "v1.0.7: nuova UI Dark grafite WHOOP + Light mode, colore Sonno #7BA1BB, 3 ring Home più compatti con Recovery rialzato ed estremità quasi nette, ring dettaglio senza card, Menu ripulito dal verde, bottom bar Liquid Glass con nuova icona Home, fix preservazione ora sveglia, Stress Live (Misura ora 60-90s), Coach multimodale con allegati/vision e 17 azioni reali con conferma 1 tap.",
-  "publishedAtUtc": "2026-12-20T20:10:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.0.9/beveltry-v1.0.9.apk",
+  "sha256": "FDD24E73A345C9160EBD2195C8F9BD1A9CA300E3BAA93D33193DDD0610D9A0F7",
+  "changelog": "v1.0.9: supporto chiavi Gemini AQ. (header x-goog-api-key e fallback Vertex AI Express Mode) e tab sport più compatte in Attività di oggi (66 dp, come Sonno notturno).",
+  "publishedAtUtc": "2026-12-21T06:12:54Z"
 }
