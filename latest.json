@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.1.8",
-  "latestBuildNumber": 18,
+  "latestVersion": "1.1.9",
+  "latestBuildNumber": 19,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.8/beveltry-v1.1.8.apk",
-  "sha256": "63BB8489D9F6A268263247333059DFD6A4F3681DBDAF71AB8C6E756C2E4A9B63",
-  "changelog": "Fix buco 45 min offline WHOOP 5.0 (CCCD/handshake retry), passi di oggi in Dashboard, stop attività fantasma, Dashboard Oggi/7g/30g, batteria staccata dal bordo, card attività durata + orario inizio-fine, fix dropdown tema chiaro, performance DB/navigazione e Garmin Connect.",
-  "publishedAtUtc": "2026-12-22T17:53:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.9/beveltry-v1.1.9.apk",
+  "sha256": "35E3DB66C752036E978DF85907B0E28CA693B249658CBE01F470B37BF847E9CD",
+  "changelog": "Integrazione Google Health Connect (solo attività/distanza/dislivello da Garmin, zero dati vitali), fix buco 45 min offline WHOOP 5.0, passi di oggi in Dashboard, stop attività fantasma, Dashboard Oggi/7g/30g, batteria staccata dal bordo, card attività durata + orario, fix dropdown tema chiaro e performance.",
+  "publishedAtUtc": "2026-12-22T18:25:00Z"
 }
