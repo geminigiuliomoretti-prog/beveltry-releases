@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.1.6",
-  "latestBuildNumber": 16,
+  "latestVersion": "1.1.7",
+  "latestBuildNumber": 17,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.6/beveltry-v1.1.6.apk",
-  "sha256": "4D91E339F606AE58A372B932C8AB6B3EB324CEB20ADE3929BFF450BE05A75912",
-  "changelog": "Fix Home (via notifiche AI, card Sonno e sveglia compatta), Diario alba full-bleed fino al top senza barra nera né testo AI, editor serie/rip/kg/recupero nelle routine Strength Trainer, anello circolare Strain nel Riepilogo Attività.",
-  "publishedAtUtc": "2026-12-22T12:54:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.7/beveltry-v1.1.7.apk",
+  "sha256": "3995393E822ADF00655A7A963CFE9A94B7EDD3E9017213F988A4CC30062EF2FC",
+  "changelog": "Fix critico sincronizzazione offline WHOOP 5.0 e refresh grafici/giorni passati, integrazione Strava (import solo se assente su Beveltry), Home con 3 mini-ring allo scroll, Diario contrasto e frasi coerenti con la data, vibrazione cinturino nello Strength Trainer.",
+  "publishedAtUtc": "2026-12-22T13:36:00Z"
 }
