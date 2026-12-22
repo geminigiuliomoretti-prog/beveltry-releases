@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.1.5",
-  "latestBuildNumber": 15,
+  "latestVersion": "1.1.6",
+  "latestBuildNumber": 16,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.5/beveltry-v1.1.5.apk",
-  "sha256": "1EEC14CD553C413538A2AA0D0999FA43CDF48A83D17FEA3C2F0913700B2DE69D",
-  "changelog": "Nuovo algoritmo fasi del sonno, Strength Trainer stile WHOOP con recupero/vibrazione, redesign Diario alba, nuova Home con notifiche AI swipe, Riepilogo Attività, Coach AI OpenAI-compatible + file conoscenza, Personalizzazioni, Export AI e Foto Profilo.",
-  "publishedAtUtc": "2026-12-22T11:58:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.6/beveltry-v1.1.6.apk",
+  "sha256": "4D91E339F606AE58A372B932C8AB6B3EB324CEB20ADE3929BFF450BE05A75912",
+  "changelog": "Fix Home (via notifiche AI, card Sonno e sveglia compatta), Diario alba full-bleed fino al top senza barra nera né testo AI, editor serie/rip/kg/recupero nelle routine Strength Trainer, anello circolare Strain nel Riepilogo Attività.",
+  "publishedAtUtc": "2026-12-22T12:54:00Z"
 }
