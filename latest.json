@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.1.10",
-  "latestBuildNumber": 20,
+  "latestVersion": "1.1.11",
+  "latestBuildNumber": 21,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.10/beveltry-v1.1.10.apk",
-  "sha256": "BFF1CF44303A007C61CD2C6A18CE5F4700148E58F47E4A952550E548C01DCBEA",
-  "changelog": "Coach AI a pagina intera (neretto reale, copia risposta, Drawer chat), scelta Attività/Strength Trainer in Avvia live, riga Sforzo (i) su 21 + cerchio nel dettaglio attività, Diario reattivo (0ms + debounce), nuovi moduli Multi Grafici (+ anteprima Home), Motore Autonomico e CBT & Sleep Banking in Analisi avanzate, nuova pipeline passi con fallback sensore telefono.",
-  "publishedAtUtc": "2026-12-22T21:06:01Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.11/beveltry-v1.1.11.apk",
+  "sha256": "C60F49E5E677CF1A9979EC397DBA41AEF28EB06EF646922F7A46489B40BD9A19",
+  "changelog": "Fix vibrazione bloccata (tasto Ferma vibrazione sempre visibile, rimossa collisione opcode 0x13, riavvio cinturino 0x1D con doppia conferma), fix recupero dati offline cronologico e invalidazione cache post catch-up nativo, ottimizzazioni performance globali (cache snapshot/contesto Coach AI, indici SQLite, chat virtualizzata, lazy mount tab e RepaintBoundary).",
+  "publishedAtUtc": "2026-12-24T12:35:30Z"
 }
