@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.1.11",
-  "latestBuildNumber": 21,
+  "latestVersion": "1.2.0",
+  "latestBuildNumber": 22,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.1.11/beveltry-v1.1.11.apk",
-  "sha256": "C60F49E5E677CF1A9979EC397DBA41AEF28EB06EF646922F7A46489B40BD9A19",
-  "changelog": "Fix vibrazione bloccata (tasto Ferma vibrazione sempre visibile, rimossa collisione opcode 0x13, riavvio cinturino 0x1D con doppia conferma), fix recupero dati offline cronologico e invalidazione cache post catch-up nativo, ottimizzazioni performance globali (cache snapshot/contesto Coach AI, indici SQLite, chat virtualizzata, lazy mount tab e RepaintBoundary).",
-  "publishedAtUtc": "2026-12-24T12:35:30Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.2.0/beveltry-v1.2.0.apk",
+  "sha256": "184C58F6442DD494CCE1D8011082515DCE84834D04C7B4129A5F78657FA250D5",
+  "changelog": "v1.2.0 (build 22) - Upgrade completo WHOOP 5.0 (DB v16): BLE lossless (cursor 0x31 padding-safe, ACK 0x17 commit-gated, GET_DATA_RANGE, CompanionDeviceManager), Worker Isolate FFI + rollup 1m + SSOT BiometricsStore (incluso whoop_home_shell.dart), contapassi sanitizzato per-minuto e sonno HMM con RRV/orientamento e stitching UNSCORED, Advisor AI SSE streaming (4 provider + Stop) ed Export CSV/ZIP streaming via SAF/FileProvider, Strength Trainer Muscular Load v2 biomeccanico e MotionTrace 6-DoF (Madgwick + ZUPT + 0x51/0x52), hardening ProGuard/R8.",
+  "publishedAtUtc": "2026-12-26T22:35:54Z"
 }
