@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.2.0",
-  "latestBuildNumber": 22,
+  "latestVersion": "1.3.0",
+  "latestBuildNumber": 23,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.2.0/beveltry-v1.2.0.apk",
-  "sha256": "184C58F6442DD494CCE1D8011082515DCE84834D04C7B4129A5F78657FA250D5",
-  "changelog": "v1.2.0 (build 22) - Upgrade completo WHOOP 5.0 (DB v16): BLE lossless (cursor 0x31 padding-safe, ACK 0x17 commit-gated, GET_DATA_RANGE, CompanionDeviceManager), Worker Isolate FFI + rollup 1m + SSOT BiometricsStore (incluso whoop_home_shell.dart), contapassi sanitizzato per-minuto e sonno HMM con RRV/orientamento e stitching UNSCORED, Advisor AI SSE streaming (4 provider + Stop) ed Export CSV/ZIP streaming via SAF/FileProvider, Strength Trainer Muscular Load v2 biomeccanico e MotionTrace 6-DoF (Madgwick + ZUPT + 0x51/0x52), hardening ProGuard/R8.",
-  "publishedAtUtc": "2026-12-26T22:35:54Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.3.0/beveltry-v1.3.0.apk",
+  "sha256": "0460995A4ADCFDD2E2D4088C3FE37B8DFCD269FCC1FC0381127573042359FAFE",
+  "changelog": "v1.3.0 (build 23) - Mappa Outdoor Universale 2D (OSM/OpenTopoMap + overlay piste OpenSnowMap), GPS Android background a schermo spento (OutdoorLocationForegroundService + SQLite WAL), barometro hardware opzionale, schema DB v17, motore analitico outdoor e telemetria Sci Alpino/Snowboard su Worker Isolate (anti-spike velocità 3s, fusione barometrica, segmentazione RUN/LIFT/IDLE, pendenza, recupero FC 60s WHOOP, semplificazione RDP, GeoJSON) ed export CSV/ZIP ski_runs.csv + route_points_gps.csv.",
+  "publishedAtUtc": "2026-12-27T09:10:09Z"
 }
