@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.3.0",
-  "latestBuildNumber": 23,
+  "latestVersion": "1.4.0",
+  "latestBuildNumber": 24,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.3.0/beveltry-v1.3.0.apk",
-  "sha256": "0460995A4ADCFDD2E2D4088C3FE37B8DFCD269FCC1FC0381127573042359FAFE",
-  "changelog": "v1.3.0 (build 23) - Mappa Outdoor Universale 2D (OSM/OpenTopoMap + overlay piste OpenSnowMap), GPS Android background a schermo spento (OutdoorLocationForegroundService + SQLite WAL), barometro hardware opzionale, schema DB v17, motore analitico outdoor e telemetria Sci Alpino/Snowboard su Worker Isolate (anti-spike velocità 3s, fusione barometrica, segmentazione RUN/LIFT/IDLE, pendenza, recupero FC 60s WHOOP, semplificazione RDP, GeoJSON) ed export CSV/ZIP ski_runs.csv + route_points_gps.csv.",
-  "publishedAtUtc": "2026-12-27T09:10:09Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.4.0/beveltry-v1.4.0.apk",
+  "sha256": "EEEEBBF9D1B311F29816FE9144C2AA10D7A72B93D338D158361C8C359C89D092",
+  "changelog": "v1.4.0 (build 24) - Consolidamento v18: Recovery ricalibrato + HRV SWS-weighted + gate 85%, Sonno Two-Pass Adaptive Onset + singolo Viterbi 4x4 + cap Sleep Debt 127m + SRI 4gg, 34 sport muscolari WHOOP + Sci Tier 2A ritarato + Strain immediato + Stress Monitor 24h, Contapassi BOOT_COUNT + Cambio giorno Cache-First LRU 21g + BackgroundAnalyticsWorker, Composizione Corporea + Calorie Flex-HR + Zone FC avanzate indipendenti dallo Strain, Obiettivi & Piani Adattivi + GoalReminder Android, Schema DB v18 + Supabase Sync Offline-First.",
+  "publishedAtUtc": "2026-12-29T21:53:00Z"
 }
