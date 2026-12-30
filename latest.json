@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.4.1",
-  "latestBuildNumber": 25,
+  "latestVersion": "1.4.2",
+  "latestBuildNumber": 26,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.4.1/beveltry-v1.4.1.apk",
-  "sha256": "14BA1550BF13EC368FA917A3ADF6E48959E9CA9FEA759EBB5720871615F2ADB1",
-  "changelog": "v1.4.1 (build 25) - Hotfix crash all'avvio su aggiornamento v17->v18 (allineamento updated_at INTEGER, ProGuard WorkManager/Startup/Room, scheduling asincrono) + ricalcolo retroattivo automatico degli ultimi 30 giorni di recuperi, sonni, strain e calorie Flex-HR.",
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.4.2/beveltry-v1.4.2.apk",
+  "sha266": "1A40C16622482D1EBBFA1DAD85CEB6A11FCEE29AE3E5EFFA30352CC8AA421DDB",
+  "changelog": "v1.4.2 (build 26) - Hotfix crash all'avvio su aggiornamento v17->v18 (allineamento updated_at INTEGER, ProGuard WorkManager/Startup/Room, scheduling asincrono) + ricalcolo retroattivo automatico degli ultimi 30 giorni di recuperi, sonni, strain e calorie Flex-HR.",
   "publishedAtUtc": "2026-12-30T07:16:00Z"
 }
