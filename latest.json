@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.4.0",
-  "latestBuildNumber": 24,
+  "latestVersion": "1.4.1",
+  "latestBuildNumber": 25,
   "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.4.0/beveltry-v1.4.0.apk",
-  "sha256": "EEEEBBF9D1B311F29816FE9144C2AA10D7A72B93D338D158361C8C359C89D092",
-  "changelog": "v1.4.0 (build 24) - Consolidamento v18: Recovery ricalibrato + HRV SWS-weighted + gate 85%, Sonno Two-Pass Adaptive Onset + singolo Viterbi 4x4 + cap Sleep Debt 127m + SRI 4gg, 34 sport muscolari WHOOP + Sci Tier 2A ritarato + Strain immediato + Stress Monitor 24h, Contapassi BOOT_COUNT + Cambio giorno Cache-First LRU 21g + BackgroundAnalyticsWorker, Composizione Corporea + Calorie Flex-HR + Zone FC avanzate indipendenti dallo Strain, Obiettivi & Piani Adattivi + GoalReminder Android, Schema DB v18 + Supabase Sync Offline-First.",
-  "publishedAtUtc": "2026-12-29T21:53:00Z"
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.4.1/beveltry-v1.4.1.apk",
+  "sha256": "14BA1550BF13EC368FA917A3ADF6E48959E9CA9FEA759EBB5720871615F2ADB1",
+  "changelog": "v1.4.1 (build 25) - Hotfix crash all'avvio su aggiornamento v17->v18 (allineamento updated_at INTEGER, ProGuard WorkManager/Startup/Room, scheduling asincrono) + ricalcolo retroattivo automatico degli ultimi 30 giorni di recuperi, sonni, strain e calorie Flex-HR.",
+  "publishedAtUtc": "2026-12-30T07:16:00Z"
 }
