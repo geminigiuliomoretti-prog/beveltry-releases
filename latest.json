@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.4.2",
-  "latestBuildNumber": 26,
-  "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.4.2/beveltry-v1.4.2.apk",
-  "sha266": "1A40C16622482D1EBBFA1DAD85CEB6A11FCEE29AE3E5EFFA30352CC8AA421DDB",
-  "changelog": "v1.4.2 (build 26) - Hotfix crash all'avvio su aggiornamento v17->v18 (allineamento updated_at INTEGER, ProGuard WorkManager/Startup/Room, scheduling asincrono) + ricalcolo retroattivo automatico degli ultimi 30 giorni di recuperi, sonni, strain e calorie Flex-HR.",
-  "publishedAtUtc": "2026-12-30T07:16:00Z"
+    "latestVersion":  "1.4.2",
+    "latestBuildNumber":  26,
+    "minSupportedBuildNumber":  1,
+    "downloadUrl":  "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.4.2/beveltry-v1.4.2.apk",
+    "sha256":  "1A40C16622482D1EBBFA1DAD85CEB6A11FCEE29AE3E5EFFA30352CC8AA421DDB",
+    "changelog":  "v1.4.2 (build 26) - Nuovo onboarding Accedi / Registrati collegato direttamente al sync automatico SQLite \u003c-\u003e Supabase (senza backup JSON manuali) e build con configurazione Supabase attiva.",
+    "publishedAtUtc":  "2026-12-30T20:21:00Z"
 }
