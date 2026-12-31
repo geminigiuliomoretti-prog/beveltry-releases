@@ -1,9 +1,9 @@
 {
-    "latestVersion":  "1.4.2",
-    "latestBuildNumber":  26,
-    "minSupportedBuildNumber":  1,
-    "downloadUrl":  "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.4.2/beveltry-v1.4.2.apk",
-    "sha256":  "1A40C16622482D1EBBFA1DAD85CEB6A11FCEE29AE3E5EFFA30352CC8AA421DDB",
-    "changelog":  "v1.4.2 (build 26) - Nuovo onboarding Accedi / Registrati collegato direttamente al sync automatico SQLite \u003c-\u003e Supabase (senza backup JSON manuali) e build con configurazione Supabase attiva.",
-    "publishedAtUtc":  "2026-12-30T20:21:00Z"
+  "latestVersion": "1.6.0",
+  "latestBuildNumber": 28,
+  "minSupportedBuildNumber": 1,
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.6.0/app-release.apk",
+  "sha256": "9C9C0CD8E00DE898240A9AF1C4A6A8832F3C92C5663764C74E5CFD28C601A80E",
+  "changelog": "v1.6.0 (build 28) - VO2 Max 3-Tier (Lab/Cooper, GPS Daniels-Gilbert + Minetti, Uth anti-bradicardia), Healthspan v2 (9 pilastri, indice 0-100, Pace of Aging corretto), DB v20 & Worker SSOT, grafici al 100% (body_composition_logs), rimossa notifica live Night Recorder.",
+  "publishedAtUtc": "2026-12-31T18:47:34Z"
 }
