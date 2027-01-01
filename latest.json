@@ -1,9 +1,7 @@
 {
-  "latestVersion": "1.6.0",
-  "latestBuildNumber": 28,
-  "minSupportedBuildNumber": 1,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.6.0/app-release.apk",
-  "sha256": "9C9C0CD8E00DE898240A9AF1C4A6A8832F3C92C5663764C74E5CFD28C601A80E",
-  "changelog": "v1.6.0 (build 28) - VO2 Max 3-Tier (Lab/Cooper, GPS Daniels-Gilbert + Minetti, Uth anti-bradicardia), Healthspan v2 (9 pilastri, indice 0-100, Pace of Aging corretto), DB v20 & Worker SSOT, grafici al 100% (body_composition_logs), rimossa notifica live Night Recorder.",
-  "publishedAtUtc": "2026-12-31T18:47:34Z"
+    "latestVersion":  "1.6.1",
+    "sha256":  "814abafb10eaf6b457e2d4943a1beaceabe0dd18c041a83382ece46e9968924d",
+    "releaseNotes":  "Radar in Altro + card Home, rimozione VO2 Max da Salute, redesign Healthspan, 4 CSV export Whoop, fix continuita FC/Stress notturni. QA mirato: PASS.",
+    "latestBuildNumber":  29,
+    "downloadUrl":  "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.6.1/app-release.apk"
 }
