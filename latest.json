@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.3",
-  "sha256": "8fed82625ad637ca37583fdc3291fde96ae8ac76a9b2d6e10c9256a6c7ae67d1",
-  "releaseNotes": "Home e navigazione aggiornate, dashboard personale configurabile e persistente, Coach AI a pagina intera con cronologia e allegati, stress live e misura puntuale, BLE Android con recupero dati alla riconnessione, strumenti sportivi e tema chiaro. Fix Smart Wake (ultimo risveglio massimo 06:50) e morfologie della curva FC notturna.",
-  "latestBuildNumber": 31,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.6.3/app-release.apk"
+  "latestVersion": "1.6.4",
+  "sha256": "e6aeb640a59787ca43ebc61802494b1d5b8b19bcf225cfae8c7b760afccd27ab",
+  "releaseNotes": "Correzione della build release: inclusi i parametri Supabase e OTA necessari al backend cloud. QA completo: flutter analyze senza problemi e 661/661 test superati.",
+  "latestBuildNumber": 32,
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.6.4/app-release.apk"
 }
