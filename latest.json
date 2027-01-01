@@ -1,7 +1,7 @@
 {
-    "latestVersion":  "1.6.1",
-    "sha256":  "814abafb10eaf6b457e2d4943a1beaceabe0dd18c041a83382ece46e9968924d",
-    "releaseNotes":  "Radar in Altro + card Home, rimozione VO2 Max da Salute, redesign Healthspan, 4 CSV export Whoop, fix continuita FC/Stress notturni. QA mirato: PASS.",
-    "latestBuildNumber":  29,
-    "downloadUrl":  "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.6.1/app-release.apk"
+    "latestVersion":  "1.6.2",
+    "sha256":  "17eb06ae860f739fc03b4d2e14fff50c5410419b5ca36a05e59959e487897621",
+    "releaseNotes":  "Nuova Account Onboarding con 3 intro 3D native e Auth cinetico, isolamento SQLite per utente (whoop_\u003cuid\u003e.db), Full Restore in 4 fasi, fix persistenza sessione e config Supabase/OTA inclusa. Nuova pagina Profilo semplificata (no tab, no streak, controllo/download aggiornamenti OTA), Radar/Autonomico/Carico–Risposta più chiari sul periodo, redesign Menu, Obiettivi+Reminder, via ITF Match Lock e fix Stress/FC notturna.",
+    "latestBuildNumber":  30,
+    "downloadUrl":  "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.6.2/app-release.apk"
 }
