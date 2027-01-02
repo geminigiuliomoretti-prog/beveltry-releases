@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.6.4",
-  "sha256": "e6aeb640a59787ca43ebc61802494b1d5b8b19bcf225cfae8c7b760afccd27ab",
-  "releaseNotes": "Correzione della build release: inclusi i parametri Supabase e OTA necessari al backend cloud. QA completo: flutter analyze senza problemi e 661/661 test superati.",
-  "latestBuildNumber": 32,
-  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.6.4/app-release.apk"
+  "latestVersion": "1.6.5",
+  "latestBuildNumber": 33,
+  "downloadUrl": "https://github.com/geminigiuliomoretti-prog/beveltry-releases/releases/download/v1.6.5/app-release.apk",
+  "sha256": "30148fb14b9e38050d2d3da8b3d1f88c941a9c839d3c9de43ad1672315f683e0",
+  "releaseNotes": "Release completa post-v1.6.2: fix BPM live e Stress dopo cambio account, nuova navigazione (Analisi/Capacita di Carico + Coach), Dashboard personalizzabile per categorie, Motore Autonomico e Radar 0-100 con legende, fix Curva FC Notturna, rimosso blocco sveglia 06:50 e backend Supabase/OTA configurato."
 }
